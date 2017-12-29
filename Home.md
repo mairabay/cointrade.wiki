@@ -1,6 +1,6 @@
 # Welcome to the cointrade wiki!
 
-For quick answers, please read our FAQ.
+For quick answers, please read our [FAQ](../FAQ).
 
 For instructions on how to setup your API Keys, click here.
 
