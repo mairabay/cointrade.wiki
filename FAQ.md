@@ -6,7 +6,7 @@
 1. Do I need to enter any credit card information to sign up?
 1. How do I donate?
 
-## [Earning](./#Earning-1)
+## [Earning](#earning-2)
 1. How much can I earn with this bot?
 1. How soon will I see profits?
 
@@ -23,7 +23,7 @@
 # Answers
 
 ## Cost
-1. ### How much does it cost to use this bot?
+1. How much does it cost to use this bot? 
 1. How will I be billed?
 1. Do I need to enter any credit card information to sign up?
 1. How do I donate?
